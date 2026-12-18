@@ -88,6 +88,8 @@ function getArchitecture(): string {
       return 'ARM';
     case 'arm64':
       return 'ARM64';
+    case 'ia32':
+      return '32bit';
     case 'x32':
       return '32bit';
     case 'x64':
